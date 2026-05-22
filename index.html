@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Fotogram</title>
+
+    <link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Tire sua selfie 📸</h1>
+
+        <!-- CAMERA -->
+
+        <video id="camera" autoplay></video>
+
+    </div>
+
+    <!-- BOTOES -->
+
+    <div class="botoes">
+
+        <button onclick="capturarPhoto('normal')">
+            Normal
+        </button>
+
+        <button onclick="capturarPhoto('cinza')">
+            Efeito Cinza
+        </button>
+
+        <button onclick="capturarPhoto('antiga')">
+            Efeito Antiga
+        </button>
+
+        <button onclick="capturarPhoto('desfoque')">
+            Efeito Desfoque
+        </button>
+
+        <button onclick="capturarPhoto('brilho')">
+            Efeito Brilho
+        </button>
+
+        <button onclick="capturarPhoto('saturacao')">
+            Efeito Saturação
+        </button>
+
+        <button onclick="capturarPhoto('opacity')">
+            Efeito Opacidade
+        </button>
+
+        <button onclick="capturarPhoto('coracao')">
+            💖 Coração
+        </button>
+
+        <button onclick="capturarPhoto('batman')">
+            🦇 Batman
+        </button>
+
+        <button onclick="capturarPhoto('cachorro')">
+            🐶 Cachorro
+        </button>
+
+        <button onclick="capturarPhoto('gato')">
+            🐱 Gato
+        </button>
+
+        <button onclick="capturarPhoto('scanner')">
+            🟢 Scanner
+        </button>
+
+        <button onclick="capturarPhoto('cyberpunk')">
+            🤖 Cyberpunk
+        </button>
+
+    </div>
+
+    <br><br>
+
+    <!-- FOTOS -->
+
+    <div id="photos"
+         class="photos"></div>
+
+    <!-- FACE API -->
+
+    <script defer
+        src="https://unpkg.com/face-api.js@0.22.2/dist/face-api.min.js">
+    </script>
+
+    <!-- JS -->
+
+    <script defer src="index.js"></script>
+
+</body>
+
+</html>
